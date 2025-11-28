@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "app.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "routes": [
+    {
+      "src": "/chat",
+      "dest": "app.js"
+    },
+    {
+      "src": "/generate-link-strategy",
+      "dest": "app.js"
+    },
+    {
+      "src": "/generate-email-sequence",
+      "dest": "app.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
