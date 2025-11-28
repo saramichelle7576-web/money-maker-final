@@ -1,0 +1,20 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello\n",
+      "hidden": false
+    },
+    {
+      "role": "user",
+      "content": "hi\n",
+      "hidden": false
+    }
+  ],
+  "title": "",
+  "id": "20251121_081232888Z",
+  "targetFile": null,
+  "chatMode": "chat",
+  "conversationNew": true,
+  "lastModified": "2025-11-21T18:19:30.293Z"
+}

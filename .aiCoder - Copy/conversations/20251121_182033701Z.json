@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "./.aiCoder/prompts/default-system-prompt.md",
+      "filePath": "./.aiCoder/prompts/default-system-prompt.md",
+      "description": "",
+      "hidden": true
+    },
+    {
+      "role": "user",
+      "content": "./.aiCoder/prompts/default-plan-prompt.md",
+      "filePath": "./.aiCoder/prompts/default-plan-prompt.md",
+      "description": "",
+      "hidden": true
+    },
+    {
+      "role": "user",
+      "content": "my-my-assistant\\.aiCoder\\conversations\\20251111_170156704Z.json",
+      "filePath": "my-my-assistant\\.aiCoder\\conversations\\20251111_170156704Z.json",
+      "description": "This is the source code you will be working on",
+      "hidden": true
+    },
+    {
+      "role": "system",
+      "content": "./.aiCoder/prompts/snippet-production-prompt.md",
+      "filePath": "./.aiCoder/prompts/snippet-production-prompt.md",
+      "description": "",
+      "hidden": true
+    }
+  ],
+  "title": "Chat about my-my-assistant\\.aiCoder\\conversations\\20251111_170156704Z.json",
+  "id": "20251121_182033701Z",
+  "targetFile": "my-my-assistant\\.aiCoder\\conversations\\20251111_170156704Z.json",
+  "chatMode": "chat",
+  "conversationNew": true,
+  "lastModified": "2025-11-21T18:20:33.709Z"
+}
