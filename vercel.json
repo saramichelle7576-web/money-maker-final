@@ -1,7 +1,7 @@
 {
   "functions": {
     "app.js": {
-      "runtime": "nodejs18.x"
+      "runtime": "@vercel/node@3.0.0"
     }
   },
   "routes": [
@@ -23,3 +23,15 @@
     }
   ]
 }
+```
+**The Fix:** We changed `"nodejs18.x"` to the stable version `"@vercel/node@3.0.0"`, which Vercel will happily accept.
+
+#### C. Save, Commit, and Deploy
+
+1.  **Save and Close** Notepad.
+2.  Run the final three commands in PowerShell:
+
+```bash
+git add vercel.json
+git commit -m "Fixed Vercel runtime version error"
+vercel --prod
